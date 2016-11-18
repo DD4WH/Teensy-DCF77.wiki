@@ -1,13 +1,15 @@
-Welcome to the Teensy-DCF77 wiki!
+This is Teensy DCF77, a software to add ultraprecise time data to your Teensy by receiving and decoding long wave time signals from DCF77, located at Frankfurt/Main, Germany. This is possible with your Teensy and very few external hardware parts.
+
+# Hardware Setup
+You need a Teensy 3.x and the Teensy audio board.
+Very little external hardware is needed:
+
 
 
 
 
 http://wetec.vrok.de/rechner/cskreis.htm
 
-# Hardware Setup
-You need a Teensy 3.x and the Teensy audio board.
-Very little external hardware is needed:
 
 ##HARDWARE (Option 1 - very low budget < 3$/€):
 
