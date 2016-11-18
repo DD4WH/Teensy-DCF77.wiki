@@ -22,7 +22,7 @@ A few hints on how to maximize the success with your setup:
 # SOFTWARE:
 
 *     the Teensy audio board takes the MIC input signal and digitizes it with 176400ksps (so you are able to receive up to 88kHz)
-*     that is a Direct Sampling Receiver like the really expensive and professional SDRs
+*     that is a Direct Sampling Receiver similar to the really expensive and professional SDRs
 *     the signal is bandpass-filtered around 77.5kHz
 *     the signal is fed to a 256-point FFT for visual inspection AND for peak analysis in order to extract the time information bits
 *     the signal is multiplied with a local oscillator working at 76900Hz
