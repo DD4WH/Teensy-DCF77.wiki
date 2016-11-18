@@ -6,6 +6,8 @@ Welcome to the Teensy-DCF77 wiki!
 http://wetec.vrok.de/rechner/cskreis.htm
 
 # Hardware Setup
+You need a Teensy 3.x and the Teensy audio board.
+Very little external hardware is needed:
 
 ##HARDWARE (Option 1 - very low budget < 3$/€):
 
