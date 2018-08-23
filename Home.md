@@ -1,7 +1,7 @@
-This is Teensy DCF77, a software aiming at adding ultraprecise time data to your Teensy by receiving and decoding long wave time signals from DCF77, located at Frankfurt/Main, Germany. This should be possible with your Teensy and very few external hardware parts. [At the moment work in progress, joint effort by Frank Boesing and Frank DD4WH]
+This is Teensy DCF77, a software aiming at adding ultraprecise time data to your Teensy by receiving and decoding long wave time signals from DCF77, located at Frankfurt/Main, Germany. This should be possible with your Teensy and very few external hardware parts. [joint effort by Frank Boesing and Frank DD4WH]
 
 # Hardware Setup
-You need a Teensy 3.x and the Teensy audio board.
+You need a Teensy 3.x and the Teensy audio board (use the MIC input of the audio board for connecting the antenna, see below).
 Very little external hardware is needed:
 
 ![](https://github.com/DD4WH/Teensy-DCF77/blob/master/Teensy_time_signal_external_hardware.JPG)
@@ -14,7 +14,7 @@ http://wetec.vrok.de/rechner/cskreis.htm
 
 A few hints on how to maximize the success with your setup:
 
-* connect GND of the MIC input to a ground connection (the heating for example): NEVER EVER USE THE GND CONNECTION OF YOUR MAINS CONNECTOR! (Do not even think about that!)
+* connect GND of the MIC input of the Teensy audio board to a ground connection (the heating for example): NEVER EVER USE THE GND CONNECTION OF YOUR MAINS CONNECTOR! (Do not even think about that!)
 * always use the coupling capacitor (100nF) to prevent MIC bias short circuit!
 * avoid/eliminate local noise: plasma TVs, switching power supplies, laptop displays, the Teensy itself! The resonating circuit should be placed a bit away from the Teensy and its oscillators, use wires of at least 20cm length to connect the resonating circuit to the Teensy MIC Input
 * if everything fails: buy a DCF77 receive module (available from 8 to 15 EURO) and connect the output to the Teensy, this should be bullet proof
@@ -22,10 +22,10 @@ A few hints on how to maximize the success with your setup:
 
 # SOFTWARE:
 
-* the Teensy audio board takes the MIC input signal and digitizes it with 176400ksps (so you are able to receive up to 88kHz)
+* the Teensy audio board takes the MIC input signal and digitizes it with 192ksps (so you are able to receive up to 96kHz)
 * that is a Direct Sampling Receiver similar to the really expensive and professional SDRs
 * the signal is bandpass-filtered around 77.5kHz
-* the signal is fed to a 256-point FFT for visual inspection AND for peak analysis in order to extract the time information bits
+* the signal is fed to a 1024-point FFT for visual inspection AND for peak analysis in order to extract the time information bits
 * the signal is multiplied with a local oscillator working at 76900Hz
 * the signal is lowpass-filtered (however, the biquads are not very good at low frequencies, be careful here!)
 * you can hear the audio signal from DCF77 with a 600Hz tone (77500Hz-76900Hz) that´s the principle of a DC (direct conversion) receiver
