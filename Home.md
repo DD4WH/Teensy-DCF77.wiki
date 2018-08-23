@@ -32,4 +32,4 @@ A few hints on how to maximize the success with your setup:
 
 For more information, have a look at this thread in the Teensy Forum:
 
-https://forum.pjrc.com/threads/40102-Time-signal-LF-Receiver-Teensy-DCF77-with-minimal-hardware-effort?p=185934#post185934
+https://forum.pjrc.com/threads/40102-Time-signal-LF-Receiver-Teensy-DCF77-with-minimal-hardware-effort
