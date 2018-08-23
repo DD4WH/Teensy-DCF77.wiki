@@ -29,3 +29,7 @@ A few hints on how to maximize the success with your setup:
 * the signal is multiplied with a local oscillator working at 76900Hz
 * the signal is lowpass-filtered (however, the biquads are not very good at low frequencies, be careful here!)
 * you can hear the audio signal from DCF77 with a 600Hz tone (77500Hz-76900Hz) that´s the principle of a DC (direct conversion) receiver
+
+For more information, have a look at this thread in the Teensy Forum:
+
+https://forum.pjrc.com/threads/40102-Time-signal-LF-Receiver-Teensy-DCF77-with-minimal-hardware-effort?p=185934#post185934
